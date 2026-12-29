@@ -5,7 +5,7 @@ int main()
     
     printf("enter a number:");
     scanf("%d",&n);
-    h
+    
     while(i<=10)
     {
         tab = n*i;
